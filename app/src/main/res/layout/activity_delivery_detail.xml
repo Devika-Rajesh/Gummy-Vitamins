@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".home_page"
+    android:background="@color/white">
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:id="@+id/drawer_layout"
+        android:background="@drawable/bg1">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <include layout="@layout/toolbar"/>
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/toolbar">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:id="@+id/tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="70dp"
+                            android:textSize="45dp"
+                            android:textColor="@color/berry"
+                            android:gravity="center"
+                            android:fontFamily="@font/galada"
+                            android:text="Delivery Details"/>
+                    </RelativeLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="First Name"
+                        android:textSize="23dp"
+                        android:layout_margin="10dp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/galada"/>
+
+                    <EditText
+                        android:id="@+id/fname"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="5dp"
+                        android:padding="8dp"
+                        android:hint="  First Name"
+                        android:background="#007A1231"
+                        android:layout_marginLeft="5dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Last Name"
+                        android:textSize="23dp"
+                        android:layout_margin="10dp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/galada"/>
+
+                    <EditText
+                        android:id="@+id/lname"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="5dp"
+                        android:padding="8dp"
+                        android:hint="  Last Name"
+                        android:background="#007A1231"
+                        android:layout_marginLeft="5dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Address"
+                        android:textSize="23dp"
+                        android:layout_margin="10dp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/galada"/>
+
+                    <EditText
+                        android:id="@+id/addr"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginTop="5dp"
+                        android:background="#007A1231"
+                        android:drawablePadding="8dp"
+                        android:hint="  Address"
+                        android:padding="8dp"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Phone Number"
+                        android:textSize="23dp"
+                        android:layout_margin="10dp"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/galada"/>
+
+                    <EditText
+                        android:id="@+id/phno"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="5dp"
+                        android:padding="8dp"
+                        android:hint="  Phone Number"
+                        android:inputType="phone"
+                        android:background="#007A1231"
+                        android:layout_marginLeft="5dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/black"/>
+
+                    <Button
+                        android:id="@+id/done"
+                        android:layout_width="200dp"
+                        android:layout_height="55dp"
+                        android:textColor="@color/berry"
+                        android:layout_gravity="center"
+                        android:text="Next"
+                        android:textSize="28dp"
+                        android:backgroundTint="#E2B0EA"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginBottom="40dp"/>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="start">
+
+            <include layout="@layout/activity_nav_drawer"/>
+
+        </RelativeLayout>
+
+    </androidx.drawerlayout.widget.DrawerLayout>
+
+</RelativeLayout>
+
+

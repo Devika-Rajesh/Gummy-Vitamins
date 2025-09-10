@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="spinner_items">
+    <item>Sharjah</item>
+    <item>Dubai</item>
+    <item>Ajman</item>
+    <item>Umm Al Quain</item>
+    <item>Ras Al Khaimah</item>
+    <item>Fujairah</item>
+    </array>
+</resources>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".home_page"
+    android:background="@color/white">
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:id="@+id/drawer_layout"
+        android:background="@color/white">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <include layout="@layout/toolbar"/>
+
+            <ScrollView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/toolbar">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/rv">
+
+                        <TextView
+                            android:id="@+id/imageView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="130dp"
+                            android:textSize="55dp"
+                            android:textColor="@color/berry"
+                            android:gravity="center"
+                            android:fontFamily="@font/galada"
+                            android:text="Profile"/>
+                    </RelativeLayout>
+
+
+
+                        <LinearLayout
+                            android:layout_width="402dp"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:orientation="vertical"
+                            android:padding="25dp">
+
+                            <ImageView
+                                android:layout_width="90dp"
+                                android:layout_height="90dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/baseline_account_circle_24" />
+
+                            <EditText
+                                android:inputType="text"
+                                android:id="@+id/name"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:layout_marginTop="30dp"
+                                android:background="@drawable/custom_edittext"
+                                android:drawablePadding="8dp"
+                                android:hint="  Your Name"
+                                android:padding="8dp"
+                                android:textColor="@color/black" />
+
+                            <EditText
+                                android:inputType="textEmailAddress"
+                                android:id="@+id/gmail"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:layout_marginTop="30dp"
+                                android:background="@drawable/custom_edittext"
+                                android:drawablePadding="8dp"
+                                android:hint="  Email"
+                                android:padding="8dp"
+                                android:textColor="@color/black" />
+
+                            <EditText
+                                android:inputType="phone"
+                                android:id="@+id/phone"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:layout_marginTop="30dp"
+                                android:background="@drawable/custom_edittext"
+                                android:drawablePadding="8dp"
+                                android:hint="  Phone Number"
+                                android:padding="8dp"
+                                android:textColor="@color/black" />
+
+                            <EditText
+                                android:inputType="text"
+                                android:id="@+id/add"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:layout_marginTop="30dp"
+                                android:background="@drawable/custom_edittext"
+                                android:drawablePadding="8dp"
+                                android:hint="  Address"
+                                android:padding="8dp"
+                                android:textColor="@color/black" />
+
+                            <Button
+                                android:id="@+id/update"
+                                android:layout_width="250dp"
+                                android:layout_height="55dp"
+                                android:textColor="@color/berry"
+                                android:layout_gravity="center"
+                                android:text="Update"
+                                android:textSize="28dp"
+                                android:backgroundTint="#BEB07FC3"
+                                android:layout_marginTop="15dp"/>
+
+                        </LinearLayout>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottom_nav"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/white_banner"
+                android:layout_alignParentBottom="true"
+                android:layout_marginEnd="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginTop="20dp"
+                app:menu="@menu/botom_navigation"/>
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="start">
+
+            <include layout="@layout/activity_nav_drawer"/>
+
+        </RelativeLayout>
+
+    </androidx.drawerlayout.widget.DrawerLayout>
+
+</RelativeLayout>
+
+

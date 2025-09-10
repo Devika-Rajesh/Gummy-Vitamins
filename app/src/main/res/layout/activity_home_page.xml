@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".home_page"
+    android:background="@color/white">
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:id="@+id/drawer_layout"
+        android:background="@color/white">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <include layout="@layout/toolbar"/>
+
+            <ScrollView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/toolbar">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/imageView"
+                            android:layout_width="350dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="30dp"
+                            android:src="@drawable/logo" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginRight="15dp"
+                        android:layout_marginLeft="15dp"
+                        android:background="@drawable/white_banner">
+
+                        <LinearLayout
+                            android:id="@+id/latest"
+                            android:layout_width="180dp"
+                            android:layout_height="280dp"
+                            android:background="@color/babyblue"
+                            android:layout_margin="5dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/galada"
+                                android:text=" Latest Releases"
+                                android:textColor="@color/teal"
+                                android:textSize="50dp"
+                                android:layout_marginTop="30dp"
+                                android:layout_marginLeft="5dp"
+                                android:layout_marginRight="5dp"/>
+                        </LinearLayout>
+
+                        <HorizontalScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_toRightOf="@+id/latest">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot1"
+                                        android:layout_width="300dp"
+                                        android:layout_height="270dp"
+
+                                        android:layout_margin="5dp"
+                                        app:srcCompat="@drawable/bottle1new"/>
+
+                                </FrameLayout>
+
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot2"
+                                        android:layout_width="300dp"
+                                        android:layout_height="270dp"
+                                        android:layout_margin="5dp"
+                                        app:srcCompat="@drawable/bottle2newnew" />
+
+                                </FrameLayout>
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot3"
+                                        android:layout_width="300dp"
+                                        android:layout_height="270dp"
+                                        android:layout_margin="5dp"
+                                        app:srcCompat="@drawable/bottle3newnew" />
+
+                                </FrameLayout>
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot4"
+                                        android:layout_width="300dp"
+                                        android:layout_height="270dp"
+                                        android:layout_margin="5dp"
+                                        app:srcCompat="@drawable/bottle4newnew" />
+
+                                </FrameLayout>
+                            </LinearLayout>
+                        </HorizontalScrollView>
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_gravity="center_horizontal"
+                        android:padding="8dp"
+                        android:background="@drawable/custom_edittext"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="left"
+                            android:text="About Us"
+                            android:textSize="40dp"
+                            android:fontFamily="@font/galada"
+                            android:textColor="@color/yellow"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/pink_banner"
+                            android:text="Our vitamin gummies are designed to meet the unique nutritional needs of each individual. By incorporating vital vitamins into a chewable and engaging layout which includes adults who may enjoy tablet fatigue. With vummies, you no longer need to worry about taking multiple pills for different vitamins and supplements."
+                            android:textSize="20dp"
+                            android:padding="10dp"
+                            android:textColor="@color/berry"
+                            android:fontFamily="@font/galada"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_gravity="center_horizontal"
+                        android:padding="8dp"
+                        android:background="@drawable/custom_edittext"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="left"
+                            android:text="Why Vummies"
+                            android:textSize="40dp"
+                            android:fontFamily="@font/galada"
+                            android:textColor="@color/blue"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/white_banner"
+                            android:text="With vummies, you can achieve your health goals with a simple and convenient solution. Our gummies are made with high-quality ingredients and are easy to consume. "
+                            android:textSize="20dp"
+                            android:padding="10dp"
+                            android:textColor="@color/dblue"
+                            android:fontFamily="@font/galada"/>
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginRight="15dp"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginBottom="60dp"
+                        android:background="@drawable/pink_banner">
+
+                        <LinearLayout
+                            android:id="@+id/picks"
+                            android:layout_width="180dp"
+                            android:layout_height="280dp"
+                            android:background="@color/pink"
+                            android:layout_margin="5dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/galada"
+                                android:text="Popular Picks"
+                                android:layout_gravity="center"
+                                android:textColor="@color/Lpink"
+                                android:textSize="50dp"
+                                android:layout_marginTop="30dp"
+                                android:layout_marginLeft="5dp"
+                                android:layout_marginRight="5dp"/>
+                        </LinearLayout>
+
+                        <HorizontalScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_toRightOf="@+id/picks">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot5"
+                                        android:layout_width="250dp"
+                                        android:layout_height="250dp"
+                                        android:layout_margin="5dp"
+                                        app:srcCompat="@drawable/vsleep"
+                                        tools:ignore="SpeakableTextPresentCheck" />
+
+                                </FrameLayout>
+
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot6"
+                                        android:layout_width="250dp"
+                                        android:layout_height="250dp"
+                                        android:layout_margin="5dp"
+                                        android:layout_marginTop="5dp"
+                                        app:srcCompat="@drawable/bundle3" />
+
+                                </FrameLayout>
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot7"
+                                        android:layout_width="250dp"
+                                        android:layout_height="250dp"
+                                        android:layout_margin="5dp"
+                                        app:srcCompat="@drawable/hair3" />
+
+                                </FrameLayout>
+                                <FrameLayout
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content">
+
+                                    <ImageButton
+                                        android:id="@+id/bot8"
+                                        android:layout_width="250dp"
+                                        android:layout_height="250dp"
+                                        android:layout_margin="5dp"
+                                        app:srcCompat="@drawable/skin4" />
+                                </FrameLayout>
+                            </LinearLayout>
+                        </HorizontalScrollView>
+                    </RelativeLayout>
+                </LinearLayout>
+
+            </ScrollView>
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottom_nav"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/white_banner"
+                android:layout_alignParentBottom="true"
+                android:layout_marginEnd="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginTop="20dp"
+                app:menu="@menu/botom_navigation"/>
+         </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="start">
+
+            <include layout="@layout/activity_nav_drawer"/>
+
+        </RelativeLayout>
+
+    </androidx.drawerlayout.widget.DrawerLayout>
+
+</RelativeLayout>
+
+

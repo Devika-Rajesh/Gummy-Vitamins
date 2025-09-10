@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "872274597251",
+    "project_id": "gummy2",
+    "storage_bucket": "gummy2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872274597251:android:bbf58a3d2603c542ec12b6",
+        "android_client_info": {
+          "package_name": "com.company.gummy2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdG3m-pV0ImpoO_PMlnI3GodPpVBnwjWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
